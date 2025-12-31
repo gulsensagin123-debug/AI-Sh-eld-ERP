@@ -1,0 +1,8 @@
+{
+  "name": "AI SHIELD Smart ERP",
+  "description": "Modern, AI-driven ERP system specialized in digital advertising protection and inventory management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
